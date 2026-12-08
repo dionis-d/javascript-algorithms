@@ -21,10 +21,8 @@ module.exports = {
   // The pattern Jest uses to detect test files.
   testRegex: '(/__tests__/.*|(\\.|/)(test|spec))\\.jsx?$',
 
-  // This option sets the URL for the jsdom environment.
-  // It is reflected in properties such as location.href.
-  // @see: https://github.com/facebook/jest/issues/6769
-  testURL: 'http://localhost/',
+  // Tests need no DOM globals, so no jsdom (and no testURL, removed in Jest 30).
+  testEnvironment: 'node',
 
   // @see: https://jestjs.io/docs/en/configuration#coveragethreshold-object
   coverageThreshold: {
